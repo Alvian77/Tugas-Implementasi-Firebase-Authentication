@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "239722975868",
+    "project_id": "projectberita-ca6e0",
+    "storage_bucket": "projectberita-ca6e0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239722975868:android:bb39a95def7c21a8c8eff9",
+        "android_client_info": {
+          "package_name": "com.example.azis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaGLKj6yrdCA93D62PLNvNHeOcuuIRMHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
